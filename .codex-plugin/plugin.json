@@ -1,0 +1,36 @@
+{
+  "name": "drawio",
+  "version": "0.1.0",
+  "description": "Editable draw.io diagrams for Codex.",
+  "author": {
+    "name": "codex-plugins",
+    "url": "https://github.com/codex-plugins"
+  },
+  "homepage": "https://github.com/codex-plugins/drawio",
+  "repository": "https://github.com/codex-plugins/drawio",
+  "keywords": [
+    "drawio",
+    "diagram",
+    "mermaid",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "drawio",
+    "shortDescription": "Generate editable diagrams in draw.io.",
+    "longDescription": "Bundles the official draw.io MCP server with a focused skill so Codex can create editable diagrams from Mermaid, CSV, or XML.",
+    "developerName": "codex-plugins",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/codex-plugins/drawio",
+    "defaultPrompt": [
+      "Use drawio to create a user login flowchart.",
+      "Use drawio to make an editable payment sequence diagram.",
+      "Use drawio to turn this org chart into an editable diagram."
+    ]
+  }
+}
